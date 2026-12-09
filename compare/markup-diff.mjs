@@ -17,7 +17,7 @@ const walk = dir => {
 };
 walk(join(dist, "preview"));
 const body = html => {
-  const m = html.match(/<body[^>]*>([\s\S]*?)(<script>\(function\(\)\{\nfunction pdContentWidth|<script type="module")/);
+  const m = html.match(/<body[^>]*>([\s\S]*?)<script/);
   return m ? m[1] : html;
 };
 // Pattern Dump rewrites ../../images/x and /images/x to /assets/images/x (documented); compare them as one.
@@ -44,7 +44,9 @@ for (const id of ids) {
   const loose = x => x.replace(/\s(href|id|for|action)=(".*?"|'.*?')/g, "").replace(/'/g, '"')
     .replace(/<(\w+)((?:\s[\w-]+="[^"]*")*)\s*(\/?)>/g, (m, t, at, sl) => `<${t}${(at.match(/\s[\w-]+="[^"]*"/g) || []).sort().join("")}${sl}>`);
   if (loose(a) === loose(b)) { console.log(`LINKS/IDS ONLY  ${id}`); attrOnly++; continue; }
-  let i = 0; while (i < a.length && a[i] === b[i]) i++;
-  console.log(`DIFFERS  ${id}\n  live: …${a.slice(Math.max(0, i - 60), i + 100)}\n  pd:   …${b.slice(Math.max(0, i - 60), i + 100)}`);
+  // Show the first difference that remains once links and ids are left out.
+  const la = loose(a), lb = loose(b);
+  let i = 0; while (i < la.length && la[i] === lb[i]) i++;
+  console.log(`DIFFERS  ${id}\n  live: …${la.slice(Math.max(0, i - 80), i + 120)}\n  pd:   …${lb.slice(Math.max(0, i - 80), i + 120)}`);
 }
 console.log(`${same} identical, ${attrOnly} differ in href/id/for/action only`);

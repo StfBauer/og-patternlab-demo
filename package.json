@@ -11,6 +11,7 @@
     "build": "pd build"
   },
   "devDependencies": {
+    "mustache": "4.2.0",
     "pattern-dump": "1.0.1",
     "typescript": "^5.9.0"
   },
