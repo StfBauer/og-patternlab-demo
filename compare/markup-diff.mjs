@@ -24,7 +24,7 @@ const body = html => {
 const norm = s => s.replace(/<!--[\s\S]*?-->/g, "").replace(/(\.\.\/)+(images|fonts|css)\/|\/assets\/(images|fonts|css)\//g, "@$2$3/").replace(/&#x27;|&#39;/g, "'").replace(/&#x3D;/g, "=").replace(/&#x60;/g, "`").replace(/\s+/g, " ").replace(/> </g, "><").trim();
 // Live names that are the kit's under another name (the kit renamed them after 2016)
 const alias = { "atoms-images-logo-footer": "atoms-images-logo-reversed" };
-let same = 0;
+let same = 0, attrOnly = 0;
 const ids = readFileSync(list, "utf8").split("\n").filter(l => l && !l.endsWith("/index.html")).map(l => l.split("/")[0]);
 for (const id of ids) {
   if (prefix && !id.startsWith(prefix)) continue;
@@ -40,7 +40,11 @@ for (const id of ids) {
   }
   const a = norm(readFileSync(cached, "utf8")), b = norm(body(readFileSync(file, "utf8")));
   if (a === b) { same++; continue; }
+  // Attributes that only carry links and ids: compared without them, and with attributes sorted.
+  const loose = x => x.replace(/\s(href|id|for|action)=(".*?"|'.*?')/g, "").replace(/'/g, '"')
+    .replace(/<(\w+)((?:\s[\w-]+="[^"]*")*)\s*(\/?)>/g, (m, t, at, sl) => `<${t}${(at.match(/\s[\w-]+="[^"]*"/g) || []).sort().join("")}${sl}>`);
+  if (loose(a) === loose(b)) { console.log(`LINKS/IDS ONLY  ${id}`); attrOnly++; continue; }
   let i = 0; while (i < a.length && a[i] === b[i]) i++;
   console.log(`DIFFERS  ${id}\n  live: …${a.slice(Math.max(0, i - 60), i + 100)}\n  pd:   …${b.slice(Math.max(0, i - 60), i + 100)}`);
 }
-console.log(`${same} identical`);
+console.log(`${same} identical, ${attrOnly} differ in href/id/for/action only`);
