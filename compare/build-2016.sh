@@ -10,7 +10,9 @@
 set -euo pipefail
 KIT=$(cd "$1" && pwd); OUT=$2; HERE=$(cd "$(dirname "$0")/.." && pwd); L=$HERE/compare/live-2016
 rm -rf "$OUT"; mkdir -p "$OUT"
-git -C "$HERE" archive HEAD | tar -x -C "$OUT"
+# Through a file: piped, git archive can get SIGPIPE when tar stops before the padding, which pipefail fails on.
+git -C "$HERE" archive -o "$OUT/.head.tar" HEAD
+tar -xf "$OUT/.head.tar" -C "$OUT" && rm "$OUT/.head.tar"
 ln -s "$HERE/node_modules" "$OUT/node_modules"
 cd "$OUT"
 
