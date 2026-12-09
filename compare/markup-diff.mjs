@@ -23,7 +23,7 @@ const body = html => {
 // Pattern Dump rewrites ../../images/x and /images/x to /assets/images/x (documented); compare them as one.
 const norm = s => s.replace(/<!--[\s\S]*?-->/g, "").replace(/(\.\.\/)+(images|fonts|css)\/|\/assets\/(images|fonts|css)\//g, "@$2$3/").replace(/&#x27;|&#39;/g, "'").replace(/&#x3D;/g, "=").replace(/&#x60;/g, "`").replace(/\s+/g, " ").replace(/> </g, "><").trim();
 // Live names that are the kit's under another name (the kit renamed them after 2016)
-const alias = { "atoms-images-logo-footer": "atoms-images-logo-reversed" };
+const alias = process.env.LIVE_NAMES ? {} : { "atoms-images-logo-footer": "atoms-images-logo-reversed" };
 let same = 0, attrOnly = 0;
 const ids = readFileSync(list, "utf8").split("\n").filter(l => l && !l.endsWith("/index.html")).map(l => l.split("/")[0]);
 for (const id of ids) {
