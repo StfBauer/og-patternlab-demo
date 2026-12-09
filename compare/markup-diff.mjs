@@ -1,0 +1,46 @@
+// Compares each component's rendered markup in a Pattern Dump build with the live Pattern Lab demo's
+// markup-only.html for the same pattern, whitespace normalised. Prints one line per pattern.
+// Usage: node compare/markup-diff.mjs <dist> <pages.txt> <cache-dir> [folder-prefix]
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, statSync } from "node:fs";
+import { join } from "node:path";
+const [dist, list, cache, prefix = ""] = process.argv.slice(2);
+mkdirSync(cache, { recursive: true });
+const strip = s => s.replace(/(^|-)\d+-/g, "$1");
+// PD previews: dist/preview/<id>/index.html; key by the id with numbers dropped and / as -
+const pd = new Map();
+const walk = dir => {
+  for (const e of readdirSync(dir)) {
+    const p = join(dir, e);
+    if (statSync(p).isDirectory()) walk(p);
+    else if (e === "index.html") pd.set(strip(p.slice(join(dist, "preview").length + 1, -"/index.html".length).replace(/\//g, "-")), p);
+  }
+};
+walk(join(dist, "preview"));
+const body = html => {
+  const m = html.match(/<body[^>]*>([\s\S]*?)(<script>\(function\(\)\{\nfunction pdContentWidth|<script type="module")/);
+  return m ? m[1] : html;
+};
+// Pattern Dump rewrites ../../images/x and /images/x to /assets/images/x (documented); compare them as one.
+const norm = s => s.replace(/<!--[\s\S]*?-->/g, "").replace(/(\.\.\/)+(images|fonts|css)\/|\/assets\/(images|fonts|css)\//g, "@$2$3/").replace(/\s+/g, " ").replace(/> </g, "><").trim();
+// Live names that are the kit's under another name (the kit renamed them after 2016)
+const alias = { "atoms-images-logo-footer": "atoms-images-logo-reversed" };
+let same = 0;
+const ids = readFileSync(list, "utf8").split("\n").filter(l => l && !l.endsWith("/index.html")).map(l => l.split("/")[0]);
+for (const id of ids) {
+  if (prefix && !id.startsWith(prefix)) continue;
+  let key = strip(id).replace(/@.*/, "");
+  key = alias[key] ?? key;
+  key = key.replace(/^pages-dashboard-(hacked|new-user)$/, "pages-dashboard~$1");
+  const file = pd.get(key);
+  if (!file) { console.log(`MISSING in PD  ${id}`); continue; }
+  const cached = join(cache, `${id}.html`);
+  if (!existsSync(cached)) {
+    const r = await fetch(`https://demo.patternlab.io/patterns/${id}/${id}.markup-only.html`);
+    writeFileSync(cached, await r.text());
+  }
+  const a = norm(readFileSync(cached, "utf8")), b = norm(body(readFileSync(file, "utf8")));
+  if (a === b) { same++; continue; }
+  let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  console.log(`DIFFERS  ${id}\n  live: …${a.slice(Math.max(0, i - 60), i + 100)}\n  pd:   …${b.slice(Math.max(0, i - 60), i + 100)}`);
+}
+console.log(`${same} identical`);
