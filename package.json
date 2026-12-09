@@ -1,0 +1,22 @@
+{
+  "name": "ogpldemo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pd dev",
+    "audit": "pd audit",
+    "typecheck": "tsc --noEmit",
+    "build:scripts": "tsc",
+    "build": "pd build"
+  },
+  "devDependencies": {
+    "pattern-dump": "1.0.1",
+    "typescript": "^5.9.0"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "@parcel/watcher": true
+  },
+  "license": "MIT"
+}
