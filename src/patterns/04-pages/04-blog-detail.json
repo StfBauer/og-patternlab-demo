@@ -29,7 +29,7 @@
     "mediaList": [
       {
         "styleModifier": "small",
-        "url": "link.pages-blog-detail",
+        "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "../../../images/sample/blog-hiker.jpg",
           "alt": "hiker with backpack"
@@ -43,7 +43,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "link.pages-blog-detail",
+        "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "../../../images/sample/blog-mtns.jpg",
           "alt": "mountain range"
@@ -57,7 +57,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "link.pages-blog-detail",
+        "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "../../../images/sample/blog-trees2.jpg",
           "alt": "forest of trees"
