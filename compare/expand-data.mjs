@@ -18,10 +18,15 @@ const templates = new Map();
 const walk = d => { for (const e of readdirSync(d)) { const p = join(d, e); if (statSync(p).isDirectory()) walk(p); else if (p.endsWith(".hbs")) { const parts = p.slice(patterns.length + 1, -4).split("/"); templates.set(`${parts[0]}-${parts.at(-1)}`.replace(/(^|-)\d+-/g, "$1"), readFileSync(p, "utf8")); } } };
 walk(patterns);
 const keywords = new Set(["if", "else", "each", "unless", "with", "this", "styleModifier"]);
-// Names read in a piece of template, following the partials it includes.
+// Names a piece of template reads in its own context: following the partials it includes (they render in the same
+// context), but not inside a nested section, whose names belong to that section's context. The nested section's own
+// name is read here.
+const nested = /\{\{#\s*([A-Za-z_][\w-]*)\s*\}\}[\s\S]*?\{\{\/\s*\1\s*\}\}/g;
 const readIn = (src, seen = new Set()) => {
-  const out = new Set([...src.matchAll(/\{\{\{?\s*[#^]?\s*([A-Za-z_][\w-]*)/g)].map(m => m[1]).filter(n => !keywords.has(n)));
-  for (const [, h] of src.matchAll(/\{\{>\s*"?([\w~-]+)/g)) if (!seen.has(h) && templates.has(h)) { seen.add(h); for (const n of readIn(templates.get(h), seen)) out.add(n); }
+  let flat = src, prev;
+  do { prev = flat; flat = flat.replace(nested, (m, n) => keywords.has(n) ? m.replace(/^\{\{#\s*\w+[^}]*\}\}|\{\{\/\s*\w+\s*\}\}$/g, "") : `{{${n}}}`); } while (flat !== prev);
+  const out = new Set([...flat.matchAll(/\{\{\{?\s*[#^]?\s*([A-Za-z_][\w-]*)/g)].map(m => m[1]).filter(n => !keywords.has(n)));
+  for (const [, h] of flat.matchAll(/\{\{>\s*"?([\w~-]+)/g)) if (!seen.has(h) && templates.has(h)) { seen.add(h); for (const n of readIn(templates.get(h), new Set(seen))) out.add(n); }
   return out;
 };
 // For each section name, the names read inside its block, in any template.
@@ -35,12 +40,24 @@ for (const src of templates.values()) for (const m of src.matchAll(/\{\{#\s*([A-
 
 const isObj = v => v && typeof v === "object" && !Array.isArray(v);
 const clone = v => JSON.parse(JSON.stringify(v));
-const merge = (a, b) => { const o = clone(a); for (const [k, v] of Object.entries(b)) o[k] = isObj(v) && isObj(o[k]) ? merge(o[k], v) : clone(v); return o; };
+// Pattern Lab merges a pattern's data over the global data with lodash's merge: objects deeply, and arrays item by
+// item, so a page's list keeps what the global list's items have and the page's don't (`styleModifier: "small"`).
+// Pattern Dump replaces arrays, so the merged items are written into the page's data.
+const merge = (a, b) => {
+  if (Array.isArray(a) && Array.isArray(b)) return b.map((v, i) => i < a.length && (isObj(v) || Array.isArray(v)) ? merge(a[i], v) : clone(v)).concat(clone(a.slice(b.length)));
+  const o = clone(a);
+  for (const [k, v] of Object.entries(b)) o[k] = (isObj(v) && isObj(o[k])) || (Array.isArray(v) && Array.isArray(o[k])) ? merge(o[k], v) : clone(v);
+  return o;
+};
 
 // Fills `obj` (a section's context) from `root`, then the sections inside it.
 const fill = (obj, name, root, depth) => {
   if (depth > 4) return obj;
-  for (const n of sections.get(name)) if (n !== name && !(n in obj) && n in root) obj[n] = clone(root[n]);
+  // A section whose value is true or a string keeps the enclosing context, so what it reads is read here too.
+  const want = new Set();
+  const add = nm => { for (const n of sections.get(nm) ?? []) { if (want.has(n)) continue; want.add(n); const v = n in obj ? obj[n] : root[n]; if (sections.has(n) && v && typeof v !== "object") add(n); } };
+  add(name);
+  for (const n of want) if (n !== name && !(n in obj) && n in root) obj[n] = clone(root[n]);
   for (const [k, v] of Object.entries(obj)) if (sections.has(k) && k !== name) visit(v, k, root, depth + 1);
   return obj;
 };

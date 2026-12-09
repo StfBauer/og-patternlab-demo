@@ -1,6 +1,7 @@
 {
   "alert": {
-    "styleModifier": "info"
+    "styleModifier": "info",
+    "alertText": "Welcome to the HikeTracker dashboard! This will keep you updated with all of your accomplishments and relevant hiking blog posts. Happy hiking!"
   },
   "alertText": "Welcome to the HikeTracker dashboard! This will keep you updated with all of your accomplishments and relevant hiking blog posts. Happy hiking!",
   "blockFeature": {
@@ -17,64 +18,89 @@
     "overlay": {
       "overlayMessage": "Let's go on a hike and climb in elevation",
       "overlayAction": "Find a Hike"
-    }
+    },
+    "url": "#"
   },
   "tileList": [
     {
-      "number": "0",
-      "headline": {
-        "short": "National Parks"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "0",
         "label": "Progress: 0%"
       },
+      "number": "0",
+      "headline": {
+        "short": "National Parks",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike",
       "overlay": {
         "overlayMessage": "What National Parks have you visited?",
         "overlayAction": "Find a National Park"
       }
     },
     {
-      "number": "0",
-      "headline": {
-        "short": "Hikes"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "0",
         "label": "Progress: 0%"
       },
+      "number": "0",
+      "headline": {
+        "short": "Hikes",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike",
       "overlay": {
         "overlayMessage": "Been on a hike recently?",
         "overlayAction": "Log Your First Hike"
       }
     },
     {
-      "number": "0",
-      "headline": {
-        "short": "Calories Burned"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "0",
         "label": "Progress: 0%"
       },
+      "number": "0",
+      "headline": {
+        "short": "Calories Burned",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike",
       "overlay": {
         "overlayMessage": "Trying to stay healthy?",
         "overlayAction": "Track Calorie Count"
       }
     },
     {
-      "number": "0",
-      "headline": {
-        "short": "Steps"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "0",
         "label": "Progress: 0%"
       },
+      "number": "0",
+      "headline": {
+        "short": "Steps",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike",
       "overlay": {
         "overlayMessage": "Counting steps?",
         "overlayAction": "Connect Your Fitbit"
@@ -82,15 +108,10 @@
     }
   ],
   "featuredPeople": {
-    "overlay": {
-      "overlayMessage": "Challenge new and old friends to a hike!",
-      "overlayAction": "Connect to your Friends"
-    },
-    "sectionTitle": "Friends",
     "mediaList": [
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/fpo_avatar.png",
           "alt": "avatar"
@@ -103,8 +124,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/fpo_avatar.png",
           "alt": "avatar"
@@ -117,8 +138,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/fpo_avatar.png",
           "alt": "avatar"
@@ -131,6 +152,13 @@
         }
       }
     ],
-    "btnText": "Find a Friend"
+    "pagination": false,
+    "sectionTitle": "Friends",
+    "btnText": "Find a Friend",
+    "overlay": {
+      "overlayMessage": "Challenge new and old friends to a hike!",
+      "overlayAction": "Connect to your Friends"
+    },
+    "textButton": true
   }
 }

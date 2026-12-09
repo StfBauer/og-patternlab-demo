@@ -134,14 +134,14 @@
           "number": "12"
         }
       ]
-    }
+    },
+    "sectionTitle": false
   },
   "featuredPeople": {
-    "sectionTitle": "Featured Hikers",
     "mediaList": [
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar4.jpg",
           "alt": "avatar"
@@ -154,8 +154,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar6.jpg",
           "alt": "avatar"
@@ -168,8 +168,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar5.jpg",
           "alt": "avatar"
@@ -182,14 +182,16 @@
         }
       }
     ],
-    "btnText": "View All Hikers"
+    "pagination": false,
+    "sectionTitle": "Featured Hikers",
+    "btnText": "View All Hikers",
+    "textButton": true
   },
   "featuredHikes": {
-    "sectionTitle": "Featured Mountains",
     "mediaList": [
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/blog-mtns.jpg",
           "alt": "avatar"
@@ -202,8 +204,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/blog-mtns2.jpg",
           "alt": "mountains"
@@ -216,8 +218,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/blog-mtns3.jpg",
           "alt": "mountains"
@@ -230,6 +232,181 @@
         }
       }
     ],
-    "btnText": "View All Hikes"
+    "pagination": false,
+    "sectionTitle": "Featured Mountains",
+    "btnText": "View All Hikes",
+    "textButton": true
+  },
+  "featuredPosts": {
+    "mediaList": [
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      }
+    ],
+    "pagination": false,
+    "sectionTitle": false,
+    "textButton": true,
+    "btnText": "Button"
+  },
+  "featuredChallenges": {
+    "mediaList": [
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      }
+    ],
+    "textButton": false,
+    "pagination": true,
+    "sectionTitle": false,
+    "paginationList": [
+      {
+        "url": "#",
+        "number": "1"
+      },
+      {
+        "url": "#",
+        "number": "2"
+      },
+      {
+        "url": "#",
+        "number": "3"
+      },
+      {
+        "url": "#",
+        "number": "4"
+      },
+      {
+        "url": "#",
+        "number": "5"
+      },
+      {
+        "url": "#",
+        "number": "6"
+      },
+      {
+        "url": "#",
+        "number": "7"
+      },
+      {
+        "url": "#",
+        "number": "8"
+      },
+      {
+        "url": "#",
+        "number": "9"
+      },
+      {
+        "url": "#",
+        "number": "10"
+      }
+    ]
   }
 }

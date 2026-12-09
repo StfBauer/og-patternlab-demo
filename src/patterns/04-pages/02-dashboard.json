@@ -18,7 +18,8 @@
     }
   ],
   "alert": {
-    "styleModifier": "info"
+    "styleModifier": "info",
+    "alertText": "An alert is messaging that tells the user some information. Alerts can be error, warning, success, or info messages"
   },
   "blockFeature": {
     "styleModifier": "featured",
@@ -30,56 +31,80 @@
       "max": "100",
       "progressValue": "100",
       "label": "Progress: 100%"
-    }
+    },
+    "url": "#"
   },
   "tileList": [
     {
-      "number": "16",
-      "headline": {
-        "short": "National Parks"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "20",
         "label": "Progress: 20%"
-      }
+      },
+      "number": "16",
+      "headline": {
+        "short": "National Parks",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike"
     },
     {
-      "number": "500",
-      "headline": {
-        "short": "Hikes"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "40",
         "label": "Progress: 40%"
-      }
+      },
+      "number": "500",
+      "headline": {
+        "short": "Hikes",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike"
     },
     {
-      "number": "62,500",
-      "headline": {
-        "short": "Calories Burned"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "60",
         "label": "Progress: 60%"
-      }
+      },
+      "number": "62,500",
+      "headline": {
+        "short": "Calories Burned",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike"
     },
     {
-      "number": "94,300,843",
-      "headline": {
-        "short": "Steps"
-      },
+      "url": "#",
       "progress": {
         "max": "100",
         "progressValue": "80",
         "label": "Progress: 80%"
-      }
+      },
+      "number": "94,300,843",
+      "headline": {
+        "short": "Steps",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
+      },
+      "max": "100",
+      "progressValue": "85",
+      "overlayMessage": "Let's go on a hike and climb in elevation",
+      "overlayAction": "Find a Hike"
     }
   ],
   "featuredChallenges": {
-    "sectionTitle": "Challenges",
     "mediaList": [
       {
         "url": "link.pages-blog-detail",
@@ -183,14 +208,14 @@
           "number": "8"
         }
       ]
-    }
+    },
+    "sectionTitle": "Challenges"
   },
   "featuredPeople": {
-    "sectionTitle": "Friends",
     "mediaList": [
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar4.jpg",
           "alt": "avatar"
@@ -203,8 +228,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar6.jpg",
           "alt": "avatar"
@@ -217,8 +242,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar5.jpg",
           "alt": "avatar"
@@ -231,6 +256,9 @@
         }
       }
     ],
-    "btnText": "View All Friends"
+    "pagination": false,
+    "sectionTitle": "Friends",
+    "btnText": "View All Friends",
+    "textButton": true
   }
 }

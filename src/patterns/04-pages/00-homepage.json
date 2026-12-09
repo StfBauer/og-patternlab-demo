@@ -13,7 +13,8 @@
     {
       "url": "link.pages-blog-detail",
       "headline": {
-        "short": "Best winter hikes around the world"
+        "short": "Best winter hikes around the world",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
       },
       "imgLandscape": {
         "src": "../../images/sample/tout-winter-hiker.jpg",
@@ -23,7 +24,8 @@
     {
       "url": "link.pages-login",
       "headline": {
-        "short": "Sign in to view your dashboard"
+        "short": "Sign in to view your dashboard",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
       },
       "imgLandscape": {
         "src": "../../images/sample/tout-leaves.jpg",
@@ -33,7 +35,8 @@
     {
       "url": "link.pages-about",
       "headline": {
-        "short": "Learn about our mission"
+        "short": "Learn about our mission",
+        "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
       },
       "imgLandscape": {
         "src": "../../images/sample/tout-mountains.jpg",
@@ -47,7 +50,6 @@
     }
   ],
   "latestPosts": {
-    "sectionTitle": "Latest From the Blog",
     "mediaList": [
       {
         "url": "link.pages-blog-detail",
@@ -89,14 +91,58 @@
         }
       }
     ],
-    "btnText": "View All Posts"
+    "textButton": false,
+    "pagination": true,
+    "sectionTitle": "Latest From the Blog",
+    "btnText": "View All Posts",
+    "paginationList": [
+      {
+        "url": "#",
+        "number": "1"
+      },
+      {
+        "url": "#",
+        "number": "2"
+      },
+      {
+        "url": "#",
+        "number": "3"
+      },
+      {
+        "url": "#",
+        "number": "4"
+      },
+      {
+        "url": "#",
+        "number": "5"
+      },
+      {
+        "url": "#",
+        "number": "6"
+      },
+      {
+        "url": "#",
+        "number": "7"
+      },
+      {
+        "url": "#",
+        "number": "8"
+      },
+      {
+        "url": "#",
+        "number": "9"
+      },
+      {
+        "url": "#",
+        "number": "10"
+      }
+    ]
   },
   "featuredPeople": {
-    "sectionTitle": "Featured Hikers",
     "mediaList": [
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar1.jpg",
           "alt": "avatar"
@@ -109,8 +155,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar2.jpg",
           "alt": "avatar"
@@ -123,8 +169,8 @@
         }
       },
       {
-        "url": "",
         "styleModifier": "small",
+        "url": "",
         "imgSquare": {
           "src": "../../../images/sample/avatar3.jpg",
           "alt": "avatar"
@@ -137,6 +183,240 @@
         }
       }
     ],
-    "btnText": "View All Hikers"
+    "pagination": false,
+    "sectionTitle": "Featured Hikers",
+    "btnText": "View All Hikers",
+    "textButton": true
+  },
+  "featuredPosts": {
+    "mediaList": [
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      }
+    ],
+    "pagination": false,
+    "sectionTitle": "Section Title",
+    "textButton": true,
+    "btnText": "Button"
+  },
+  "featuredChallenges": {
+    "mediaList": [
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      }
+    ],
+    "textButton": false,
+    "pagination": true,
+    "sectionTitle": "Section Title",
+    "paginationList": [
+      {
+        "url": "#",
+        "number": "1"
+      },
+      {
+        "url": "#",
+        "number": "2"
+      },
+      {
+        "url": "#",
+        "number": "3"
+      },
+      {
+        "url": "#",
+        "number": "4"
+      },
+      {
+        "url": "#",
+        "number": "5"
+      },
+      {
+        "url": "#",
+        "number": "6"
+      },
+      {
+        "url": "#",
+        "number": "7"
+      },
+      {
+        "url": "#",
+        "number": "8"
+      },
+      {
+        "url": "#",
+        "number": "9"
+      },
+      {
+        "url": "#",
+        "number": "10"
+      }
+    ]
+  },
+  "featuredHikes": {
+    "mediaList": [
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      },
+      {
+        "styleModifier": "small",
+        "url": "#",
+        "headline": {
+          "short": "Lorem ipsum dolor sit (37 characters)",
+          "medium": "Track your hikes. Challenge your friends. Get out there and start exploring."
+        },
+        "excerpt": {
+          "short": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+          "medium": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        "imgSquare": {
+          "src": "../../images/fpo_square.png",
+          "alt": "Square Image"
+        }
+      }
+    ],
+    "pagination": false,
+    "sectionTitle": "Section Title",
+    "textButton": true,
+    "btnText": "Button"
   }
 }
