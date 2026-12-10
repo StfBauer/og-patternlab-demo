@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Document",
+  "description": "The frame every layout is built on. The demo's templates bring their own header and footer, so it adds nothing.",
+  "type": "object",
+  "properties": {
+    "site": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "The site's name"
+        },
+        "routes": {
+          "type": "object",
+          "description": "Each demo page's workbench id and its route on the site, for pl-site-links",
+          "properties": {
+            "04-pages/00-homepage": {
+              "type": "string"
+            },
+            "04-pages/01-login": {
+              "type": "string"
+            },
+            "04-pages/02-dashboard": {
+              "type": "string"
+            },
+            "04-pages/03-blog-index": {
+              "type": "string"
+            },
+            "04-pages/04-blog-detail": {
+              "type": "string"
+            },
+            "04-pages/05-about": {
+              "type": "string"
+            },
+            "04-pages/06-contact": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

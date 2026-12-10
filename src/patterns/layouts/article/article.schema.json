@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Article",
+  "description": "Article: a blog post, in the demo's blog detail page; the sidebar lists the blog's other posts.",
+  "type": "object",
+  "required": [
+    "title"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "related": {
+          "x-pd-query": {
+            "collections": "same",
+            "sort": "date",
+            "limit": 3
+          }
+        }
+      }
+    },
+    "htmlText": {
+      "type": "string",
+      "contentMediaType": "text/markdown"
+    }
+  },
+  "x-pd-content": "htmlText",
+  "x-pd-prose-images": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "sizes": "(min-width: 50em) 60vw, 100vw"
+  }
+}

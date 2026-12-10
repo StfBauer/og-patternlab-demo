@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Home",
+  "description": "The home page: the demo's homepage pattern.",
+  "type": "object",
+  "required": [
+    "title"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "latest": {
+          "x-pd-query": {
+            "collections": "blog",
+            "sort": "date",
+            "limit": 3
+          }
+        }
+      }
+    }
+  }
+}

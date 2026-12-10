@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "About",
+  "description": "About: the demo's about page, its text from the page's markdown.",
+  "type": "object",
+  "required": [
+    "title"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "htmlText": {
+      "type": "string",
+      "contentMediaType": "text/markdown"
+    }
+  },
+  "x-pd-content": "htmlText",
+  "x-pd-prose-images": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "sizes": "(min-width: 50em) 60vw, 100vw"
+  }
+}
