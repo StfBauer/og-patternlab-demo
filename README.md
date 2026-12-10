@@ -1,77 +1,65 @@
-# ogpldemo
+# Pattern Lab's demo on Pattern Dump
 
-A design system worked on with [Pattern Dump](https://www.npmjs.com/package/pattern-dump).
+Pattern Lab's Mustache demo (HikeTracker, `@pattern-lab/starterkit-mustache-demo` 5.0.0, MIT, by Brad Frost and
+Dave Olsen) moved to [Pattern Dump](https://www.npmjs.com/package/pattern-dump) 1.0.1. One build writes three things
+from the demo's 63 patterns:
+
+- **the site:** the demo's pages as a website, with a blog of six posts;
+- **the component pages:** one for each of the 51 atoms, molecules and organisms, and an overview;
+- **the workbench:** the style guide, at `/workbench/`.
+
+The tag `faithful-2016` is the migration before the site: the 63 patterns as Pattern Lab had them, rendering like the
+live demo pixel for pixel (130 of 130 screenshots, with the 2016 files). It stays the reference.
+
+## Work on it
 
 ```bash
-npm run dev     # the workbench at http://localhost:4000
+npm install
+npm run dev     # the site at http://live.localhost:4000/, the workbench at http://pd.localhost:4000/
 npm run audit   # static defects across every component
-npm run typecheck      # type-check the behaviour scripts
-npm run build:scripts  # compile them to lib/scripts (JavaScript + type declarations)
 ```
 
-## Layout
+`pd dev` serves the site's pages and the workbench, but not the component pages: only `pd build` writes them. A link
+to `/components/` answers 404 in `pd dev`.
 
-| Path | What lives there |
+## Build and view it
+
+```bash
+npm run build                              # pd build, then the workbench copied into site/workbench/
+cd site && python3 -m http.server 4801     # http://localhost:4801/ (no download needed)
+```
+
+`pd build` alone leaves `site/` without `workbench/`: the workbench is written to `dist/`, built for `/workbench/`.
+
+After adding or renaming a pattern, run `npm run links`: it writes the pattern links (`src/data/link.json`) for the
+workbench's path.
+
+## What isn't from the 2016 demo
+
+Each of these was needed for the site Pattern Dump builds, or for a link that pointed nowhere.
+
+| Change | Where | Why |
+|---|---|---|
+| Image alt texts for the five pictures in the about, contact and article text | `compare/html-to-md.mjs` | The demo gives none; a site page refuses an image without one |
+| A visually hidden `<h1>` on the home, login and dashboard pages | `src/patterns/layouts/{home,login,dashboard}` | The demo's templates have no `<h1>`; a site page needs one |
+| `id="search-form"` on the search form | `src/patterns/01-molecules/forms/search.hbs` | The header's search toggle links to `#search-form`, which pointed at nothing |
+| A "Components" link in the footer's navigation | the layouts (`pl-append`) | The component pages are linked from the footer; the footer's text is as in 2016 |
+| The image atoms write `{{pd-image}}`, the logos carry their size, image paths are `/assets/images/` | `src/patterns/00-atoms/images/`, the data | A site page needs a width and height on every image and raster images as WebP variants |
+| `body > img { width: auto }` | `src/styles/site/images.scss` | A width attribute stopped an image directly in the demo's body (a flex column) from stretching as it did in 2016 |
+| The navigation's links go to the workbench's pages | `src/data/link.json`, the data | Pattern Lab's `link.` paths, which Pattern Dump doesn't resolve |
+| The overlay's close button works | `src/scripts/overlay.ts` | Pattern Dump loads scripts as modules, where the demo's undeclared loop variable is an error |
+| The blog's list items carry their data from the enclosing data | `src/data/`, the pages' JSON | Mustache found it there; Handlebars doesn't look (`compare/expand-data.mjs`) |
+
+The photos are the demo's, without credits in its repository. Their source is to be settled before anything is
+public.
+
+## Folders
+
+| Path | What |
 |---|---|
-| `pattern-dump.config.ts` | where everything is: every path resolves against this folder |
-| `src/patterns/<category>/<name>/` | one component: `<name>.hbs`, `.json` data, `.md` docs, `.schema.json` |
-| `src/patterns/<category>/<name>/<name>~<variant>.json` | a variant that overrides data |
-| `src/patterns/<category>/<name>/<name>~<variant>.hbs` | a variant with its own markup |
-| `src/styles/` | SCSS mirroring `src/patterns/` (`atoms/button.scss` styles `atoms/button`) |
-| `src/styles/base/` | shared rules with no single owner, linked beneath every preview |
-| `themes/<name>.theme.scss` | a theme: custom properties under `[data-theme="<name>"]` |
-| `assets/` | served at `/assets/` |
-| `src/scripts/<id>.ts` | a behaviour script, loaded by the components that name it |
-| `tsconfig.json` | TypeScript settings for `src/scripts` |
-
-Include a component from another with its handle, `<category>-<name>`: `{{> atoms-button }}`.
-A variant handle contains `~`, so quote it: `{{> "atoms-button~secondary" }}`.
-
-A folder's `index.md` titles it and can order its children by name. `...` stands for every child
-the list doesn't name, so a folder you add later needs no edit here:
-
-```md
----
-title: Atoms
-order: [button, ..., badge]
----
-```
-
-Any component (in its `.md`) or folder (in its `index.md`) can also rank itself with a number. Without
-one its rank is `0`; lower comes first, whatever the parent's list says. This puts a folder before
-every rank-0 sibling (`order: 10` would put it after them):
-
-```md
----
-title: Projects
-order: -10
----
-```
-
-Siblings sort by rank first, then by the parent's list, then alphabetically.
-`src/patterns/index.md` orders the top-level folders.
-
-## Behaviour scripts
-
-A script is a TypeScript module in `src/scripts/`. A component loads it by naming it in its `.md`
-frontmatter, and every preview that shows the component (directly or included in another) loads it:
-
-```md
----
-title: Search field
-requireScript: [search-field]
----
-```
-
-To load a script into every preview, list it in `pattern-dump.config.ts`: `globalScripts: ["<id>"]`.
-
-`npm run dev` compiles scripts itself (esbuild) and reloads the preview when one changes; there is no
-build step while you work. `tsconfig.json` is for your editor, `npm run typecheck` and
-`npm run build:scripts`, which writes JavaScript and type declarations to `lib/scripts/`.
-
-To let another package in your repository import the compiled scripts, export them from `package.json`:
-
-```json
-"files": ["lib/scripts"],
-"exports": { "./package.json": "./package.json", "./scripts/*": "./lib/scripts/*" }
-```
+| `src/patterns/` | The demo's patterns; `layouts/` and `partials/` are the website's skin (private in the workbench) |
+| `src/styles/` | The demo's SCSS; `site/` holds the component pages' styles and the image rule |
+| `src/data/` | The demo's global data, and `link.json` |
+| `src/helpers/site.mjs` | The website's helpers: `pl-page`, `pl-site-links`, `pl-posts`, `pl-append`, `pl-object` |
+| `pages/` | The website's pages and the blog |
+| `compare/` | The scripts that converted and compared the demo, and their results |
