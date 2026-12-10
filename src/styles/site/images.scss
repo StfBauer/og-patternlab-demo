@@ -1,0 +1,6 @@
+// The demo's images had no width and height attributes in 2016. Pattern Dump's site needs both on every image, and
+// a width attribute is used as the image's CSS width when no rule sets one. An image directly in the demo's body,
+// a flex column (an image atom on its own), then keeps that width instead of stretching to the body's, as it did in
+// 2016. This gives those images their width back. Only those: an image elsewhere keeps its attribute's width, and
+// one with srcset (a page's markdown image) would otherwise take its width from sizes.
+body > img { width: auto; }
