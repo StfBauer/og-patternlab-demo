@@ -6,10 +6,23 @@
     "imgHero": {
       "type": "object",
       "properties": {
-        "src": { "type": "string", "x-pd-image": { "widths": [640, 1280, 1920], "sizes": "100vw" } },
-        "alt": { "type": "string" }
+        "src": {
+          "type": "string",
+          "x-pd-image": {
+            "widths": [
+              640,
+              1280
+            ],
+            "sizes": "1280px"
+          }
+        },
+        "alt": {
+          "type": "string"
+        }
       }
     },
-    "styleModifier": { "type": "string" }
+    "styleModifier": {
+      "type": "string"
+    }
   }
 }

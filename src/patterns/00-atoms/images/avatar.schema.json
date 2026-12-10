@@ -9,12 +9,26 @@
         "avatar": {
           "type": "object",
           "properties": {
-            "src": { "type": "string", "x-pd-image": { "widths": [80, 160, 300], "sizes": "5rem" } },
-            "alt": { "type": "string" }
+            "src": {
+              "type": "string",
+              "x-pd-image": {
+                "widths": [
+                  80,
+                  160,
+                  300
+                ],
+                "sizes": "300px"
+              }
+            },
+            "alt": {
+              "type": "string"
+            }
           }
         }
       }
     },
-    "styleModifier": { "type": "string" }
+    "styleModifier": {
+      "type": "string"
+    }
   }
 }
