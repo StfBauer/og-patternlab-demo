@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hero Image",
+  "type": "object",
+  "properties": {
+    "imgHero": {
+      "type": "object",
+      "properties": {
+        "src": { "type": "string", "x-pd-image": { "widths": [640, 1280, 1920], "sizes": "100vw" } },
+        "alt": { "type": "string" }
+      }
+    },
+    "styleModifier": { "type": "string" }
+  }
+}

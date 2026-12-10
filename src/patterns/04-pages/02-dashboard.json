@@ -109,7 +109,7 @@
       {
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-mtns3.jpg",
+          "src": "/assets/images/sample/blog-mtns3.jpg",
           "alt": "red mountains"
         },
         "headline": {
@@ -122,7 +122,7 @@
       {
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-trees.jpg",
+          "src": "/assets/images/sample/blog-trees.jpg",
           "alt": "road with trees"
         },
         "headline": {
@@ -135,7 +135,7 @@
       {
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-mtns2.jpg",
+          "src": "/assets/images/sample/blog-mtns2.jpg",
           "alt": "mountain and lake"
         },
         "headline": {
@@ -148,7 +148,7 @@
       {
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-mtns.jpg",
+          "src": "/assets/images/sample/blog-mtns.jpg",
           "alt": "mountain range"
         },
         "headline": {
@@ -161,7 +161,7 @@
       {
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/blog-trees2.jpg",
+          "src": "/assets/images/sample/blog-trees2.jpg",
           "alt": "forest of trees"
         },
         "headline": {
@@ -217,7 +217,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar4.jpg",
+          "src": "/assets/images/sample/avatar4.jpg",
           "alt": "avatar"
         },
         "headline": {
@@ -231,7 +231,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar6.jpg",
+          "src": "/assets/images/sample/avatar6.jpg",
           "alt": "avatar"
         },
         "headline": {
@@ -245,7 +245,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar5.jpg",
+          "src": "/assets/images/sample/avatar5.jpg",
           "alt": "avatar"
         },
         "headline": {

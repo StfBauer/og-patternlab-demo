@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Square Image",
+  "type": "object",
+  "properties": {
+    "imgSquare": {
+      "type": "object",
+      "properties": {
+        "src": { "type": "string", "x-pd-image": { "widths": [160, 320, 600], "sizes": "(min-width: 50em) 10rem, 25vw" } },
+        "alt": { "type": "string" }
+      }
+    },
+    "styleModifier": { "type": "string" }
+  }
+}

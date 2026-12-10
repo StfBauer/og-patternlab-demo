@@ -1,6 +1,6 @@
 {
   "pageTitle": "About Us",
-  "htmlText": "<p>Hike Tracker prides itself on being the best in the hiking business. Established in 2016, Hike Tracker has grown substantially into one of the top contenders in the business. Our applications provide some of the most in depth data that you can get your hands on.<p>We live and breathe hiking just like you. Our researchers find the latest and greatest in the hiking world and provide tricks, tips, and secrets to our customers.</p><img src='../../../images/sample/hiking.jpg' class='c-text-passage__img' />",
+  "htmlText": "<p>Hike Tracker prides itself on being the best in the hiking business. Established in 2016, Hike Tracker has grown substantially into one of the top contenders in the business. Our applications provide some of the most in depth data that you can get your hands on.<p>We live and breathe hiking just like you. Our researchers find the latest and greatest in the hiking world and provide tricks, tips, and secrets to our customers.</p><img src='/assets/images/sample/hiking.jpg' class='c-text-passage__img' />",
   "form": false,
   "sectionTitle": "Latest posts",
   "featuredPosts": {
@@ -9,7 +9,7 @@
         "styleModifier": "small",
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-mtns.jpg",
+          "src": "/assets/images/sample/blog-mtns.jpg",
           "alt": "mountain range"
         },
         "headline": {
@@ -23,7 +23,7 @@
         "styleModifier": "small",
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-trees2.jpg",
+          "src": "/assets/images/sample/blog-trees2.jpg",
           "alt": "forest of trees"
         },
         "headline": {
@@ -37,7 +37,7 @@
         "styleModifier": "small",
         "url": "/04-pages/04-blog-detail/",
         "imgSquare": {
-          "src": "../../../images/sample/blog-hiker.jpg",
+          "src": "/assets/images/sample/blog-hiker.jpg",
           "alt": "hiker with backpack"
         },
         "headline": {
@@ -59,7 +59,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar4.jpg",
+          "src": "/assets/images/sample/avatar4.jpg",
           "alt": "avatar"
         },
         "headline": {
@@ -73,7 +73,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar6.jpg",
+          "src": "/assets/images/sample/avatar6.jpg",
           "alt": "avatar"
         },
         "headline": {
@@ -87,7 +87,7 @@
         "styleModifier": "small",
         "url": "",
         "imgSquare": {
-          "src": "../../../images/sample/avatar5.jpg",
+          "src": "/assets/images/sample/avatar5.jpg",
           "alt": "avatar"
         },
         "headline": {
@@ -117,7 +117,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -133,7 +133,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -149,7 +149,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       }
@@ -214,7 +214,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -230,7 +230,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -246,7 +246,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -262,7 +262,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       }
@@ -328,7 +328,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -345,7 +345,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       },
@@ -362,7 +362,7 @@
           "long": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
         },
         "imgSquare": {
-          "src": "../../images/fpo_square.png",
+          "src": "/assets/images/fpo_square.png",
           "alt": "Square Image"
         }
       }

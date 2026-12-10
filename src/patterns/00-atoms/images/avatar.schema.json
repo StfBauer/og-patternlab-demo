@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Avatar",
+  "type": "object",
+  "properties": {
+    "img": {
+      "type": "object",
+      "properties": {
+        "avatar": {
+          "type": "object",
+          "properties": {
+            "src": { "type": "string", "x-pd-image": { "widths": [80, 160, 300], "sizes": "5rem" } },
+            "alt": { "type": "string" }
+          }
+        }
+      }
+    },
+    "styleModifier": { "type": "string" }
+  }
+}

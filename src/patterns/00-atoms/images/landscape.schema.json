@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Landscape Image",
+  "type": "object",
+  "properties": {
+    "imgLandscape": {
+      "type": "object",
+      "properties": {
+        "src": { "type": "string", "x-pd-image": { "widths": [480, 960], "sizes": "(min-width: 50em) 33vw, 100vw" } },
+        "alt": { "type": "string" }
+      }
+    },
+    "styleModifier": { "type": "string" }
+  }
+}
