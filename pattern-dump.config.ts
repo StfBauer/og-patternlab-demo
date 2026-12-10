@@ -43,12 +43,12 @@ export default defineConfig({
   site: {
     pagesDir: "./pages",
     outDir: "./site",
-    workbenchUrl: "/workbench/",
+    workbenchUrl: "/og-patternlab-demo/workbench/",
     lang: "en",
     // A private preview: every page noindex, no sitemap, and so no feeds either until the site is public.
     index: false,
-    // The address of the private preview; canonical URLs, the sitemap and the feeds are built from it.
-    url: "http://localhost:4801/",
+    // The site's address, a GitHub project page: every page is served under /og-patternlab-demo/.
+    url: "https://stfbauer.github.io/og-patternlab-demo/",
     // The blog's feed (blog/feed.xml) and the site's (feed.xml).
     feeds: { author: { name: "HikeTracker" } },
     // Component pages for every atom, molecule and organism (templates and pages stay in the workbench), and the
@@ -77,8 +77,8 @@ export default defineConfig({
       },
     },
   },
-  // The workbench is published inside the site, at /workbench/ (npm run build copies it there).
-  build: { basePath: "/workbench/" },
+  // The workbench is published inside the site, at /og-patternlab-demo/workbench/ (npm run build copies it there).
+  build: { basePath: "/og-patternlab-demo/workbench/" },
 
   shell: {
     brand: { title: "Pattern Lab demo" },

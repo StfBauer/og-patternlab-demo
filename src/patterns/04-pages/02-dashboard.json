@@ -2,7 +2,7 @@
   "primaryNav": [
     {
       "label": "Dashboard",
-      "url": "/workbench/04-pages/02-dashboard/"
+      "url": "/og-patternlab-demo/workbench/04-pages/02-dashboard/"
     },
     {
       "label": "Friends",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Logout",
-      "url": "/workbench/04-pages/01-login/"
+      "url": "/og-patternlab-demo/workbench/04-pages/01-login/"
     }
   ],
   "alert": {
@@ -107,7 +107,7 @@
   "featuredChallenges": {
     "mediaList": [
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns3.jpg",
           "alt": "red mountains"
@@ -120,7 +120,7 @@
         }
       },
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-trees.jpg",
           "alt": "road with trees"
@@ -133,7 +133,7 @@
         }
       },
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns2.jpg",
           "alt": "mountain and lake"
@@ -146,7 +146,7 @@
         }
       },
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns.jpg",
           "alt": "mountain range"

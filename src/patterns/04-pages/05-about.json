@@ -7,7 +7,7 @@
     "mediaList": [
       {
         "styleModifier": "small",
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns.jpg",
           "alt": "mountain range"
@@ -21,7 +21,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-trees2.jpg",
           "alt": "forest of trees"
@@ -35,7 +35,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-hiker.jpg",
           "alt": "hiker with backpack"

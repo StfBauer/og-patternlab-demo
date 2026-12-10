@@ -8,6 +8,9 @@ from the demo's 63 patterns:
 - **the component pages:** one for each of the 51 atoms, molecules and organisms, and an overview;
 - **the workbench:** the style guide, at `/workbench/`.
 
+It's built for <https://stfbauer.github.io/og-patternlab-demo/>, a GitHub project page, so every address is under
+`/og-patternlab-demo/`.
+
 The tag `faithful-2016` is the migration before the site: the 63 patterns as Pattern Lab had them, rendering like the
 live demo pixel for pixel (130 of 130 screenshots, with the 2016 files). It stays the reference.
 
@@ -15,21 +18,23 @@ live demo pixel for pixel (130 of 130 screenshots, with the 2016 files). It stay
 
 ```bash
 npm install
-npm run dev     # the site at http://live.localhost:4000/, the workbench at http://pd.localhost:4000/
+npm run dev     # the site at http://live.localhost:4000/og-patternlab-demo/, the workbench at http://pd.localhost:4000/
 npm run audit   # static defects across every component
 ```
 
 `pd dev` serves the site's pages and the workbench, but not the component pages: only `pd build` writes them. A link
-to `/components/` answers 404 in `pd dev`.
+to `/og-patternlab-demo/components/` answers 404 in `pd dev`.
 
 ## Build and view it
 
 ```bash
-npm run build                              # pd build, then the workbench copied into site/workbench/
-cd site && python3 -m http.server 4801     # http://localhost:4801/ (no download needed)
+npm run build     # pd build, then the workbench copied into site/workbench/
+npm run preview   # http://localhost:4801/og-patternlab-demo/, served by Python's own server (no download)
 ```
 
-`pd build` alone leaves `site/` without `workbench/`: the workbench is written to `dist/`, built for `/workbench/`.
+`npm run preview` serves `site/` under the same path as on GitHub Pages, so a link that misses the path fails locally
+too. `pd build` alone leaves `site/` without `workbench/`: the workbench is written to `dist/`, built for
+`/og-patternlab-demo/workbench/`.
 
 After adding or renaming a pattern, run `npm run links`: it writes the pattern links (`src/data/link.json`) for the
 workbench's path.
@@ -50,8 +55,12 @@ Each of these was needed for the site Pattern Dump builds, or for a link that po
 | The overlay's close button works | `src/scripts/overlay.ts` | Pattern Dump loads scripts as modules, where the demo's undeclared loop variable is an error |
 | The blog's list items carry their data from the enclosing data | `src/data/`, the pages' JSON | Mustache found it there; Handlebars doesn't look (`compare/expand-data.mjs`) |
 
-The photos are the demo's, without credits in its repository. Their source is to be settled before anything is
-public.
+## Licence
+
+The patterns, styles, scripts, data and images come from the kit, which is MIT licensed:
+[LICENSE.pattern-lab-demo](LICENSE.pattern-lab-demo), "Copyright (c) 2013-14 Brad Frost, http://bradfrostweb.com & Dave Olsen, http://dmolsen.com". The photos are
+the ones the kit ships on npm and GitHub and the live demo at demo.patternlab.io shows; they are redistributed here
+as the kit distributes them, under its licence and notice. The kit gives no further credits for them.
 
 ## Folders
 

@@ -1,5 +1,5 @@
 {
-  "name": "ogpldemo",
+  "name": "og-patternlab-demo",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "build:scripts": "tsc",
     "build": "pd build && rm -rf site/workbench && cp -R dist site/workbench",
-    "links": "node compare/link-paths.mjs /workbench/"
+    "links": "node compare/link-paths.mjs /og-patternlab-demo/workbench/",
+    "preview": "mkdir -p .preview && ln -sfn ../site .preview/og-patternlab-demo && cd .preview && python3 -m http.server 4801"
   },
   "devDependencies": {
     "mustache": "4.2.0",

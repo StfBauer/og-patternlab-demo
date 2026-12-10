@@ -54,37 +54,37 @@
   "primaryNav": [
     {
       "label": "About",
-      "url": "/workbench/04-pages/05-about/"
+      "url": "/og-patternlab-demo/workbench/04-pages/05-about/"
     },
     {
       "label": "Blog",
-      "url": "/workbench/04-pages/03-blog-index/"
+      "url": "/og-patternlab-demo/workbench/04-pages/03-blog-index/"
     },
     {
       "label": "Contact",
-      "url": "/workbench/04-pages/06-contact/"
+      "url": "/og-patternlab-demo/workbench/04-pages/06-contact/"
     },
     {
       "label": "Login",
-      "url": "/workbench/04-pages/01-login/"
+      "url": "/og-patternlab-demo/workbench/04-pages/01-login/"
     }
   ],
   "footerNav": [
     {
       "label": "About",
-      "url": "/workbench/04-pages/05-about/"
+      "url": "/og-patternlab-demo/workbench/04-pages/05-about/"
     },
     {
       "label": "Blog",
-      "url": "/workbench/04-pages/03-blog-index/"
+      "url": "/og-patternlab-demo/workbench/04-pages/03-blog-index/"
     },
     {
       "label": "Contact",
-      "url": "/workbench/04-pages/06-contact/"
+      "url": "/og-patternlab-demo/workbench/04-pages/06-contact/"
     },
     {
       "label": "Login",
-      "url": "/workbench/04-pages/01-login/"
+      "url": "/og-patternlab-demo/workbench/04-pages/01-login/"
     }
   ],
   "url": "#",

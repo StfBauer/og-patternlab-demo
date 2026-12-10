@@ -11,7 +11,7 @@
   },
   "toutList": [
     {
-      "url": "/workbench/04-pages/04-blog-detail/",
+      "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
       "headline": {
         "short": "Best winter hikes around the world",
         "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
@@ -22,7 +22,7 @@
       }
     },
     {
-      "url": "/workbench/04-pages/01-login/",
+      "url": "/og-patternlab-demo/workbench/04-pages/01-login/",
       "headline": {
         "short": "Sign in to view your dashboard",
         "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
@@ -33,7 +33,7 @@
       }
     },
     {
-      "url": "/workbench/04-pages/05-about/",
+      "url": "/og-patternlab-demo/workbench/04-pages/05-about/",
       "headline": {
         "short": "Learn about our mission",
         "medium": "Lorem ipsum dolor sit amet, consectetur adipiscing elit iopa. (76 characters)"
@@ -52,7 +52,7 @@
   "latestPosts": {
     "mediaList": [
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns3.jpg",
           "alt": "red mountains"
@@ -65,7 +65,7 @@
         }
       },
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-trees.jpg",
           "alt": "road with trees"
@@ -78,7 +78,7 @@
         }
       },
       {
-        "url": "/workbench/04-pages/04-blog-detail/",
+        "url": "/og-patternlab-demo/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns2.jpg",
           "alt": "mountain and lake"
