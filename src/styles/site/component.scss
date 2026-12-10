@@ -86,7 +86,6 @@ $measure: 44rem;
 // The examples: opaque frames, the design system paints their ground.
 .component-example { margin: tokens.$space-md 0; }
 .component-example iframe { display: block; inline-size: 100%; border: 0; }
-.component-intro > .component-example { border-block: $hairline; }
 .component-example-stage { overflow: hidden; }
 .component-example figcaption { margin-block-start: tokens.$space-xs; color: var(--color-text-muted, #4b5563); font-size: 0.875rem; }
 
