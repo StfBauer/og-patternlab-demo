@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "mustache": "4.2.0",
-    "pattern-dump": "1.0.1",
+    "pattern-dump": "1.0.2",
     "playwright": "1.60.0",
     "typescript": "^5.9.0"
   },

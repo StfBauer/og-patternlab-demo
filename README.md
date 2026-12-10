@@ -1,7 +1,7 @@
 # Pattern Lab's demo on Pattern Dump
 
 Pattern Lab's Mustache demo (HikeTracker, `@pattern-lab/starterkit-mustache-demo` 5.0.0, MIT, by Brad Frost and
-Dave Olsen) moved to [Pattern Dump](https://www.npmjs.com/package/pattern-dump) 1.0.1. One build writes three things
+Dave Olsen) moved to [Pattern Dump](https://www.npmjs.com/package/pattern-dump) 1.0.2. One build writes three things
 from the demo's 63 patterns:
 
 - **the site:** the demo's pages as a website, with a blog of six posts;
