@@ -11,12 +11,12 @@
 1280	00-atoms-forms-02-select-menu	identical	0	1280x900	1280x900	
 1280	00-atoms-forms-03-radio-button	identical	0	1280x900	1280x900	
 1280	00-atoms-forms-04-checkbox	identical	0	1280x900	1280x900	
-1280	00-atoms-images-avatar	differs	865963	1280x1280	1280x900	1280x844+0+56
+1280	00-atoms-images-avatar	differs	46935	1280x1280	1280x1280	1116x1043+80+237
 1280	00-atoms-images-hero	differs	20241	1280x900	1280x900	1193x321+31+196
-1280	00-atoms-images-landscape	differs	767779	1280x900	1280x900	1280x721+0+0
+1280	00-atoms-images-landscape	differs	33074	1280x900	1280x900	1188x319+31+196
 1280	00-atoms-images-logo-footer	identical	0	1280x900	1280x900	
 1280	00-atoms-images-logo	identical	0	1280x900	1280x900	
-1280	00-atoms-images-square	differs	1411362	1280x1280	1280x900	600x600+0+0
+1280	00-atoms-images-square	differs	62410	1280x1280	1280x1280	1079x933+100+160
 1280	00-atoms-text-headings	identical	0	1280x900	1280x900	
 1280	00-atoms-text-hr	identical	0	1280x900	1280x900	
 1280	00-atoms-text-inline-elements	identical	0	1280x900	1280x900	
@@ -76,7 +76,7 @@
 390	00-atoms-forms-02-select-menu	identical	0	780x1688	780x1688	
 390	00-atoms-forms-03-radio-button	identical	0	780x1688	780x1688	
 390	00-atoms-forms-04-checkbox	identical	0	780x1688	780x1688	
-390	00-atoms-images-avatar	differs	204780	780x1688	780x1688	686x669+38+111
+390	00-atoms-images-avatar	differs	17336	780x1688	780x1688	680x635+49+145
 390	00-atoms-images-hero	differs	6778	780x1688	780x1688	727x195+19+120
 390	00-atoms-images-landscape	differs	12141	780x1688	780x1688	724x194+19+120
 390	00-atoms-images-logo-footer	identical	0	780x1688	780x1688	

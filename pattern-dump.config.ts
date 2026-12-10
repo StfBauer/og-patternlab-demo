@@ -1,4 +1,14 @@
+import { readdirSync } from "node:fs";
 import { defineConfig } from "pattern-dump";
+
+// Every component id under the given folders of src/patterns: each .hbs that isn't a variant.
+function componentIds(folders: string[]): string[] {
+  return folders.flatMap(folder =>
+    (readdirSync(`src/patterns/${folder}`, { recursive: true }) as string[])
+      .filter(f => f.endsWith(".hbs") && !f.includes("~"))
+      .map(f => `${folder}/${f.slice(0, -4)}`)
+      .sort());
+}
 
 // Pattern Lab's Mustache demo (HikeTracker), moved to Pattern Dump as it is.
 // Every path below resolves against this project's root (the folder this file lives in).
@@ -35,27 +45,21 @@ export default defineConfig({
     outDir: "./site",
     workbenchUrl: "/workbench/",
     lang: "en",
+    // A private preview: every page noindex, no sitemap, and so no feeds either until the site is public.
+    index: false,
     // The address of the private preview; canonical URLs, the sitemap and the feeds are built from it.
     url: "http://localhost:4801/",
     // The blog's feed (blog/feed.xml) and the site's (feed.xml).
     feeds: { author: { name: "HikeTracker" } },
-    // Component pages for the patterns whose docs have text of their own, and the overview at /components/.
+    // Component pages for every atom, molecule and organism (templates and pages stay in the workbench), and the
+    // overview at /components/.
     kiosk: {
       path: "/components/",
-      components: [
-        "00-atoms/00-global/00-brand-colors",
-        "00-atoms/00-global/01-neutral-colors",
-        "00-atoms/00-global/02-utility-colors",
-        "00-atoms/00-global/03-fonts",
-        "00-atoms/00-global/04-animations",
-        "01-molecules/blocks/block-hero",
-        "01-molecules/blocks/block-media",
-        "01-molecules/blocks/block-tile",
-        "01-molecules/blocks/block-tout",
-      ],
+      components: componentIds(["00-atoms", "01-molecules", "02-organisms"]),
       sections: [
-        { title: "Global", folders: ["00-atoms/00-global"] },
-        { title: "Blocks", folders: ["01-molecules/blocks"] },
+        { title: "Atoms", folders: ["00-atoms"] },
+        { title: "Molecules", folders: ["01-molecules"] },
+        { title: "Organisms", folders: ["02-organisms"] },
       ],
       product: "HikeTracker",
     },
