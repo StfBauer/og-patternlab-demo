@@ -1,0 +1,130 @@
+1280	00-atoms-00-global-00-brand-colors	identical	0	1280x900	1280x900	
+1280	00-atoms-00-global-01-neutral-colors	identical	0	1280x900	1280x900	
+1280	00-atoms-00-global-02-utility-colors	identical	0	1280x900	1280x900	
+1280	00-atoms-00-global-03-fonts	identical	0	1280x900	1280x900	
+1280	00-atoms-00-global-04-animations	identical	0	1280x900	1280x900	
+1280	00-atoms-buttons-button	identical	0	1280x900	1280x900	
+1280	00-atoms-buttons-text-button	identical	0	1306x900	1306x900	
+1280	00-atoms-feedback-progress	identical	0	1280x900	1280x900	
+1280	00-atoms-forms-00-text-field	identical	0	1280x900	1280x900	
+1280	00-atoms-forms-01-text-area	identical	0	1280x900	1280x900	
+1280	00-atoms-forms-02-select-menu	identical	0	1280x900	1280x900	
+1280	00-atoms-forms-03-radio-button	identical	0	1280x900	1280x900	
+1280	00-atoms-forms-04-checkbox	identical	0	1280x900	1280x900	
+1280	00-atoms-images-avatar	differs	865963	1280x1280	1280x900	1280x844+0+56
+1280	00-atoms-images-hero	differs	20241	1280x900	1280x900	1193x321+31+196
+1280	00-atoms-images-landscape	differs	767779	1280x900	1280x900	1280x721+0+0
+1280	00-atoms-images-logo-footer	identical	0	1280x900	1280x900	
+1280	00-atoms-images-logo	identical	0	1280x900	1280x900	
+1280	00-atoms-images-square	differs	1411362	1280x1280	1280x900	600x600+0+0
+1280	00-atoms-text-headings	identical	0	1280x900	1280x900	
+1280	00-atoms-text-hr	identical	0	1280x900	1280x900	
+1280	00-atoms-text-inline-elements	identical	0	1280x900	1280x900	
+1280	00-atoms-text-paragraph	identical	0	1280x900	1280x900	
+1280	00-atoms-text-preformatted-text	identical	0	1280x900	1280x900	
+1280	01-molecules-blocks-block-hero	differs	15933	1280x900	1280x900	1193x320+31+62
+1280	01-molecules-blocks-block-media@inreview	differs	868	1280x900	1280x900	146x128+15+22
+1280	01-molecules-blocks-block-tile	identical	0	1280x900	1280x900	
+1280	01-molecules-blocks-block-tout	differs	9662	1280x900	1280x900	603x163+16+99
+1280	01-molecules-forms-field	identical	0	1280x900	1280x900	
+1280	01-molecules-forms-search	identical	0	1280x900	1280x900	
+1280	01-molecules-forms-textarea	identical	0	1280x900	1280x900	
+1280	01-molecules-layout-00-one-up	identical	0	1288x900	1288x900	
+1280	01-molecules-media-figure-with-caption	differs	9662	1280x900	1280x900	603x163+16+99
+1280	01-molecules-media-logo-footer-link	identical	0	1280x900	1280x900	
+1280	01-molecules-media-logo-link	differs	554	1280x900	1280x900	200x34+16+3
+1280	01-molecules-messaging-alert	identical	0	1280x900	1280x900	
+1280	01-molecules-messaging-overlay	identical	0	1280x900	1280x900	
+1280	01-molecules-navigation-footer-nav	identical	0	1280x900	1280x900	
+1280	01-molecules-navigation-pagination	identical	0	1280x900	1280x900	
+1280	01-molecules-navigation-primary-nav	identical	0	1280x900	1280x900	
+1280	01-molecules-text-blockquote	identical	0	1280x900	1280x900	
+1280	02-organisms-00-global-footer	differs	622	1280x900	1280x900	200x34+16+32
+1280	02-organisms-00-global-header	differs	554	1280x900	1280x900	200x34+16+27
+1280	02-organisms-forms-stacked-form	identical	0	1280x900	1280x900	
+1280	02-organisms-lists-media-list	differs	2604	1280x900	1280x900	146x540+15+22
+1280	02-organisms-lists-tile-list	identical	0	1280x900	1280x900	
+1280	02-organisms-lists-tout-list	differs	9819	1288x900	1288x900	1249x103+11+72
+1280	02-organisms-sections-section-media-list	differs	2604	1280x900	1280x900	146x540+15+75
+1280	02-organisms-sections-tile-grid	identical	0	1280x900	1280x900	
+1280	02-organisms-text-page-header	identical	0	1280x900	1280x900	
+1280	02-organisms-text-text-blob	identical	0	1280x900	1280x900	
+1280	03-templates-blog-index	differs	3889	1280x1583	1280x1583	933x1383+16+27
+1280	03-templates-dashboard	differs	4706	1280x1869	1280x1869	933x1669+16+27
+1280	03-templates-detail	differs	1282	1280x1583	1280x1583	933x1383+16+27
+1280	03-templates-form	differs	457	1280x900	1280x900	192x33+544+65
+1280	03-templates-homepage	differs	29009	1280x1826	1280x1826	1229x1626+16+27
+1280	04-pages-00-homepage	differs	575319	1280x1826	1280x1826	1280x1626+0+27
+1280	04-pages-01-login	differs	457	1280x900	1280x900	192x33+544+65
+1280	04-pages-02-dashboard-hacked	differs	131979	1280x2099	1280x2099	939x1899+16+27
+1280	04-pages-02-dashboard-new-user	differs	125852	1280x2075	1280x2075	934x1875+16+27
+1280	04-pages-02-dashboard	differs	131976	1280x2075	1280x2075	939x1875+16+27
+1280	04-pages-03-blog-index	differs	158505	1280x1764	1280x1764	939x1565+16+27
+1280	04-pages-04-blog-detail	differs	11192	1280x8084	1280x8084	939x7884+16+27
+1280	04-pages-05-about	differs	11195	1280x1177	1280x1177	939x977+16+27
+1280	04-pages-06-contact	differs	11659	1280x1643	1280x1643	939x1443+16+27
+390	00-atoms-00-global-00-brand-colors	identical	0	780x1688	780x1688	
+390	00-atoms-00-global-01-neutral-colors	identical	0	780x1688	780x1688	
+390	00-atoms-00-global-02-utility-colors	identical	0	780x1688	780x1688	
+390	00-atoms-00-global-03-fonts	identical	0	780x1688	780x1688	
+390	00-atoms-00-global-04-animations	identical	0	780x1688	780x1688	
+390	00-atoms-buttons-button	identical	0	780x1688	780x1688	
+390	00-atoms-buttons-text-button	identical	0	834x1802	834x1802	
+390	00-atoms-feedback-progress	identical	0	780x1688	780x1688	
+390	00-atoms-forms-00-text-field	identical	0	780x1688	780x1688	
+390	00-atoms-forms-01-text-area	identical	0	780x1688	780x1688	
+390	00-atoms-forms-02-select-menu	identical	0	780x1688	780x1688	
+390	00-atoms-forms-03-radio-button	identical	0	780x1688	780x1688	
+390	00-atoms-forms-04-checkbox	identical	0	780x1688	780x1688	
+390	00-atoms-images-avatar	differs	204780	780x1688	780x1688	686x669+38+111
+390	00-atoms-images-hero	differs	6778	780x1688	780x1688	727x195+19+120
+390	00-atoms-images-landscape	differs	12141	780x1688	780x1688	724x194+19+120
+390	00-atoms-images-logo-footer	identical	0	780x1688	780x1688	
+390	00-atoms-images-logo	identical	0	780x1688	780x1688	
+390	00-atoms-images-square	differs	23531	780x1688	780x1688	657x569+61+97
+390	00-atoms-text-headings	identical	0	780x1688	780x1688	
+390	00-atoms-text-hr	identical	0	780x1688	780x1688	
+390	00-atoms-text-inline-elements	identical	0	780x1758	780x1758	
+390	00-atoms-text-paragraph	identical	0	780x1688	780x1688	
+390	00-atoms-text-preformatted-text	identical	0	780x1688	780x1688	
+390	01-molecules-blocks-block-hero	differs	6778	780x1688	780x1688	727x195+19+120
+390	01-molecules-blocks-block-media@inreview	differs	712	780x1688	780x1688	130x114+13+19
+390	01-molecules-blocks-block-tile	identical	0	780x1688	780x1688	
+390	01-molecules-blocks-block-tout	differs	11208	780x1688	780x1688	724x194+19+120
+390	01-molecules-forms-field	identical	0	780x1688	780x1688	
+390	01-molecules-forms-search	identical	0	780x1688	780x1688	
+390	01-molecules-forms-textarea	identical	0	780x1688	780x1688	
+390	01-molecules-layout-00-one-up	identical	0	796x1724	796x1724	
+390	01-molecules-media-figure-with-caption	differs	12141	780x1688	780x1688	724x194+19+120
+390	01-molecules-media-logo-footer-link	identical	0	780x1688	780x1688	
+390	01-molecules-media-logo-link	differs	1420	780x1688	780x1688	400x68+32+6
+390	01-molecules-messaging-alert	identical	0	780x1688	780x1688	
+390	01-molecules-messaging-overlay	identical	0	780x1688	780x1688	
+390	01-molecules-navigation-footer-nav	identical	0	780x1688	780x1688	
+390	01-molecules-navigation-pagination	identical	0	780x1688	780x1688	
+390	01-molecules-navigation-primary-nav	identical	0	780x1688	780x1688	
+390	01-molecules-text-blockquote	identical	0	780x1688	780x1688	
+390	02-organisms-00-global-footer	differs	1521	780x1688	780x1688	400x68+32+64
+390	02-organisms-00-global-header	differs	1420	780x1688	780x1688	400x68+32+46
+390	02-organisms-forms-stacked-form	identical	0	780x1688	780x1688	
+390	02-organisms-lists-media-list	differs	2136	780x1688	780x1688	130x1100+13+19
+390	02-organisms-lists-tile-list	identical	0	780x1688	780x1688	
+390	02-organisms-lists-tout-list	differs	33838	796x1724	796x1724	724x1192+19+136
+390	02-organisms-sections-section-media-list	differs	2136	780x1706	780x1706	130x1100+13+125
+390	02-organisms-sections-tile-grid	identical	0	780x1688	780x1688	
+390	02-organisms-text-page-header	identical	0	780x1688	780x1688	
+390	02-organisms-text-text-blob	identical	0	780x1688	780x1688	
+390	03-templates-blog-index	differs	4972	780x5112	780x5112	400x4644+32+46
+390	03-templates-dashboard	differs	4785	780x5788	780x5788	400x5320+32+46
+390	03-templates-detail	differs	3943	780x4980	780x4980	400x4512+32+46
+390	03-templates-form	differs	1322	780x1688	780x1688	384x65+198+130
+390	03-templates-homepage	differs	38170	780x6330	780x6330	727x5862+19+46
+390	04-pages-00-homepage	differs	886289	780x5534	780x5534	780x5066+0+46
+390	04-pages-01-login	differs	1322	780x1688	780x1688	384x65+198+130
+390	04-pages-02-dashboard-hacked	differs	103699	780x5460	780x5460	400x4992+32+46
+390	04-pages-02-dashboard-new-user	differs	78332	780x5458	780x5458	400x4990+32+46
+390	04-pages-02-dashboard	differs	103714	780x5412	780x5412	400x4944+32+46
+390	04-pages-03-blog-index	differs	138145	780x5352	780x5352	400x4884+32+46
+390	04-pages-04-blog-detail	differs	48809	780x13446	780x13446	400x12976+32+46
+390	04-pages-05-about	differs	48629	780x3452	780x3452	400x2984+32+46
+390	04-pages-06-contact	differs	49968	780x4396	780x4396	400x3928+32+46
