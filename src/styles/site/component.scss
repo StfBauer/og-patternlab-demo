@@ -40,7 +40,7 @@ $measure: 44rem;
 
 @container component-layout (width >= 48em) {
   .component-layout-grid:has(> .component-nav) { grid-template-columns: 13rem minmax(0, 1fr); }
-  .component-nav { position: sticky; inset-block-start: tokens.$space-lg; align-self: start; max-block-size: calc(100dvh - 2 * #{tokens.$space-lg}); overflow: auto; }
+  .component-nav { position: sticky; inset-block-start: tokens.$space-lg; align-self: start; max-block-size: calc(100dvh - 2 * #{tokens.$space-lg}); overflow: auto; padding-inline: 0.25rem; margin-inline: -0.25rem; }
   .component-nav-fold > summary { list-style: none; cursor: default; pointer-events: none; }
   .component-nav-fold > summary::-webkit-details-marker { display: none; }
   .component-nav-fold::details-content { content-visibility: visible; block-size: auto; }
@@ -62,7 +62,7 @@ $measure: 44rem;
   .component-page { grid-template-columns: minmax(0, 1fr) 12rem; }
   .component-intro { grid-column: 1 / -1; }
   .component-body { grid-column: 1; grid-row: 2; }
-  .component-toc { grid-column: 2; grid-row: 2; position: sticky; inset-block-start: tokens.$space-lg; align-self: start; margin-block-start: 3rem; padding: 0; border: 0; max-block-size: calc(100dvh - 2 * #{tokens.$space-lg}); overflow: auto; }
+  .component-toc { grid-column: 2; grid-row: 2; position: sticky; inset-block-start: tokens.$space-lg; align-self: start; margin-block-start: 3rem; padding: 0; border: 0; max-block-size: calc(100dvh - 2 * #{tokens.$space-lg}); overflow: auto; padding-inline: 0.25rem; margin-inline: -0.25rem; }
   .component-toc > ol { columns: auto; }
 }
 
