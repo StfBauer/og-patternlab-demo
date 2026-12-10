@@ -8,7 +8,8 @@
     "audit": "pd audit",
     "typecheck": "tsc --noEmit",
     "build:scripts": "tsc",
-    "build": "pd build"
+    "build": "pd build && rm -rf site/workbench && cp -R dist site/workbench",
+    "links": "node compare/link-paths.mjs /workbench/"
   },
   "devDependencies": {
     "mustache": "4.2.0",

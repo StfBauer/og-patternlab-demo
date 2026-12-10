@@ -1,0 +1,7 @@
+{{#> partials-document }}
+{{#pl-site-links site.routes}}{{> organisms-header }}{{/pl-site-links}}
+<main role="main" class="l">
+{{{body}}}
+</main>
+{{#pl-site-links site.routes}}{{> organisms-footer footerNav=(pl-append footerNav label="Components" url="/components/") }}{{/pl-site-links}}
+{{/partials-document}}

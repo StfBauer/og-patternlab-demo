@@ -1,3 +1,3 @@
 {{#> partials-document }}
-{{#pl-site-links site.routes}}{{> pages-blog-index latestPosts=(pl-posts page.children latestPosts) }}{{/pl-site-links}}
+{{#pl-site-links site.routes}}{{> pages-blog-index (pl-page "04-pages/03-blog-index" footerNav=(pl-append footerNav label="Components" url="/components/") latestPosts=(pl-object mediaList=(pl-posts page.children))) }}{{/pl-site-links}}
 {{/partials-document}}

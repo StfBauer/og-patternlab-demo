@@ -1,3 +1,5 @@
 {{#> partials-document }}
-{{#pl-site-links site.routes}}{{> pages-login }}{{/pl-site-links}}
+{{!-- The demo's login page has no h1; the site needs one, so the layout adds it, hidden with the demo's own class. --}}
+<h1 class="is-vishidden">{{title}}</h1>
+{{#pl-site-links site.routes}}{{> pages-login (pl-page "04-pages/01-login" footerNav=(pl-append footerNav label="Components" url="/components/")) }}{{/pl-site-links}}
 {{/partials-document}}

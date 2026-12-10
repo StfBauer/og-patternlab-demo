@@ -54,37 +54,37 @@
   "primaryNav": [
     {
       "label": "About",
-      "url": "/04-pages/05-about/"
+      "url": "/workbench/04-pages/05-about/"
     },
     {
       "label": "Blog",
-      "url": "/04-pages/03-blog-index/"
+      "url": "/workbench/04-pages/03-blog-index/"
     },
     {
       "label": "Contact",
-      "url": "/04-pages/06-contact/"
+      "url": "/workbench/04-pages/06-contact/"
     },
     {
       "label": "Login",
-      "url": "/04-pages/01-login/"
+      "url": "/workbench/04-pages/01-login/"
     }
   ],
   "footerNav": [
     {
       "label": "About",
-      "url": "/04-pages/05-about/"
+      "url": "/workbench/04-pages/05-about/"
     },
     {
       "label": "Blog",
-      "url": "/04-pages/03-blog-index/"
+      "url": "/workbench/04-pages/03-blog-index/"
     },
     {
       "label": "Contact",
-      "url": "/04-pages/06-contact/"
+      "url": "/workbench/04-pages/06-contact/"
     },
     {
       "label": "Login",
-      "url": "/04-pages/01-login/"
+      "url": "/workbench/04-pages/01-login/"
     }
   ],
   "url": "#",

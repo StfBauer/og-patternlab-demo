@@ -27,7 +27,7 @@
     "mediaList": [
       {
         "styleModifier": "small",
-        "url": "/04-pages/04-blog-detail/",
+        "url": "/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns3.jpg",
           "alt": "red mountains"
@@ -41,7 +41,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "/04-pages/04-blog-detail/",
+        "url": "/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-trees.jpg",
           "alt": "road with trees"
@@ -55,7 +55,7 @@
       },
       {
         "styleModifier": "small",
-        "url": "/04-pages/04-blog-detail/",
+        "url": "/workbench/04-pages/04-blog-detail/",
         "imgSquare": {
           "src": "/assets/images/sample/blog-mtns2.jpg",
           "alt": "mountain and lake"
