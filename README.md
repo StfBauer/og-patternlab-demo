@@ -29,7 +29,7 @@ to `/og-patternlab-demo/components/` answers 404 in `pd dev`.
 
 ```bash
 npm run build     # pd build, then the workbench copied into site/workbench/
-npm run preview   # http://localhost:4801/og-patternlab-demo/, served by Python's own server (no download)
+npm run preview   # http://localhost:4811/og-patternlab-demo/, served by Python's own server (no download)
 ```
 
 `npm run preview` serves `site/` under the same path as on GitHub Pages, so a link that misses the path fails locally
