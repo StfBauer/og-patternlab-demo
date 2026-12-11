@@ -22,8 +22,7 @@ npm run dev     # the site at http://live.localhost:4000/og-patternlab-demo/, th
 npm run audit   # static defects across every component
 ```
 
-`pd dev` serves the site's pages and the workbench, but not the component pages: only `pd build` writes them. A link
-to `/og-patternlab-demo/components/` answers 404 in `pd dev`.
+The component pages exist only after `npm run build`.
 
 ## Build and view it
 
@@ -32,12 +31,7 @@ npm run build     # pd build, then the workbench copied into site/workbench/
 npm run preview   # http://localhost:4811/og-patternlab-demo/, served by Python's own server (no download)
 ```
 
-`npm run preview` serves `site/` under the same path as on GitHub Pages, so a link that misses the path fails locally
-too. `pd build` alone leaves `site/` without `workbench/`: the workbench is written to `dist/`, built for
-`/og-patternlab-demo/workbench/`.
-
-After adding or renaming a pattern, run `npm run links`: it writes the pattern links (`src/data/link.json`) for the
-workbench's path.
+`npm run preview` serves `site/` under the same path as on GitHub Pages.
 
 ## Ask it with an agent
 
@@ -49,32 +43,27 @@ has the tools and the editor setup.
 
 Each of these was needed for the site Pattern Dump builds, or for a link that pointed nowhere.
 
-| Change | Where | Why |
-|---|---|---|
-| Image alt texts for the five pictures in the about, contact and article text | `compare/html-to-md.mjs` | The demo gives none; a site page refuses an image without one |
-| A visually hidden `<h1>` on the home, login and dashboard pages | `src/patterns/layouts/{home,login,dashboard}` | The demo's templates have no `<h1>`; a site page needs one |
-| `id="search-form"` on the search form | `src/patterns/01-molecules/forms/search.hbs` | The header's search toggle links to `#search-form`, which pointed at nothing |
-| A "Components" link in the footer's navigation | the layouts (`pl-append`) | The component pages are linked from the footer; the footer's text is as in 2016 |
-| The image atoms write `{{pd-image}}`, the logos carry their size, image paths are `/assets/images/` | `src/patterns/00-atoms/images/`, the data | A site page needs a width and height on every image and raster images as WebP variants |
-| `body > img { width: auto }` | `src/styles/site/images.scss` | A width attribute stopped an image directly in the demo's body (a flex column) from stretching as it did in 2016 |
-| The navigation's links go to the workbench's pages | `src/data/link.json`, the data | Pattern Lab's `link.` paths, which Pattern Dump doesn't resolve |
-| The overlay's close button works | `src/scripts/overlay.ts` | Pattern Dump loads scripts as modules, where the demo's undeclared loop variable is an error |
-| The blog's list items carry their data from the enclosing data | `src/data/`, the pages' JSON | Mustache found it there; Handlebars doesn't look (`compare/expand-data.mjs`) |
+| Change | Why |
+|---|---|
+| Image alt texts for the five pictures in the about, contact and article text | The demo gives none; a site page refuses an image without one |
+| A visually hidden `<h1>` on the home, login and dashboard pages | The demo's templates have no `<h1>`; a site page needs one |
+| `id="search-form"` on the search form | The header's search toggle links to `#search-form`, which pointed at nothing |
+| A "Components" link in the footer's navigation | The component pages are linked from the footer; the footer's text is as in 2016 |
+| The image atoms write `{{pd-image}}`, the logos carry their size, image paths are `/assets/images/` | A site page needs a width and height on every image and raster images as WebP variants |
+| `body > img { width: auto }` | A width attribute stopped an image directly in the demo's body (a flex column) from stretching as it did in 2016 |
+| The navigation's links go to the workbench's pages | Pattern Lab's `link.` paths, which Pattern Dump doesn't resolve |
+| The overlay's close button works | Pattern Dump loads scripts as modules, where the demo's undeclared loop variable is an error |
+| The blog's list items carry their data from the enclosing data | Mustache found it there; Handlebars doesn't look (`compare/expand-data.mjs`) |
 
 ## Licence
 
 The patterns, styles, scripts, data and images come from the kit, which is MIT licensed:
 [LICENSE.pattern-lab-demo](LICENSE.pattern-lab-demo), "Copyright (c) 2013-14 Brad Frost, http://bradfrostweb.com & Dave Olsen, http://dmolsen.com". The photos are
-the ones the kit ships on npm and GitHub and the live demo at demo.patternlab.io shows; they are redistributed here
-as the kit distributes them, under its licence and notice. The kit gives no further credits for them.
+the ones the kit ships on npm and GitHub and the live demo at demo.patternlab.io shows; they are redistributed here.
+The kit gives no further credits for them.
 
 ## Folders
 
-| Path | What |
-|---|---|
-| `src/patterns/` | The demo's patterns; `layouts/` and `partials/` are the website's skin (private in the workbench) |
-| `src/styles/` | The demo's SCSS; `site/` holds the component pages' styles and the image rule |
-| `src/data/` | The demo's global data, and `link.json` |
-| `src/helpers/site.mjs` | The website's helpers: `pl-page`, `pl-site-links`, `pl-posts`, `pl-append`, `pl-object` |
-| `pages/` | The website's pages and the blog |
-| `compare/` | The scripts that converted and compared the demo, and their results |
+In `src/patterns/`, `layouts/` and `partials/` are the website's skin, private in the workbench. `compare/` holds the
+scripts that converted and compared the demo, and their results; after adding or renaming a pattern, `npm run links`
+writes the pattern links (`src/data/link.json`) for the workbench's path.
