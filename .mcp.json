@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "pattern-dump": {
+      "type": "stdio",
       "command": "npx",
       "args": ["--no-install", "pd", "mcp"]
     }
