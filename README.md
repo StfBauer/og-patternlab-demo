@@ -41,34 +41,9 @@ workbench's path.
 
 ## Ask it with an agent
 
-Pattern Dump has an MCP server, so an agent such as Claude Code can ask about the patterns before it changes one: what
-a pattern takes, what includes it, which pages show it, and what a change reaches. The server answers from the project
-itself and only reads.
-
-`.mcp.json` in this folder starts it:
-
-```json
-{
-  "mcpServers": {
-    "pattern-dump": {
-      "command": "npx",
-      "args": ["--no-install", "pd", "mcp"]
-    }
-  }
-}
-```
-
-`--no-install` makes `npx` use the Pattern Dump of `npm install` and never download the unrelated npm package `pd`.
-Run `npm install` first, then `claude` in this folder, and accept the server when Claude Code asks. Then ask, for
-example:
-
-- What uses the media block, and which pages show it?
-- If I change the media block, what else do I need to check?
-- What does the header take, and where is it used?
-
-Cursor and VS Code don't read `.mcp.json`: copy the block into the editor's own MCP settings, `.cursor/mcp.json` for
-Cursor, `.vscode/mcp.json` for VS Code, where the key is `servers`, not `mcpServers`.
-[MCP server](https://pattern-dump.design/reference/mcp/) has every tool.
+`.mcp.json` starts Pattern Dump's MCP server, so an agent such as Claude Code can ask what a pattern takes, what
+includes it and what a change reaches. Run `npm install` first; [MCP server](https://pattern-dump.design/reference/mcp/)
+has the tools and the editor setup.
 
 ## What isn't from the 2016 demo
 
