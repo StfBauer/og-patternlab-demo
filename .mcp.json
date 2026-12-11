@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pattern-dump": {
+      "command": "npx",
+      "args": ["--no-install", "pd", "mcp"]
+    }
+  }
+}
